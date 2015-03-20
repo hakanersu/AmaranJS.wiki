@@ -60,3 +60,16 @@ So recommended setup should look like;
 </body>
 </html>
 ```
+
+### CDN Usage
+
+You can find AmaranJS at [jsDelivr](http://www.jsdelivr.com/) 
+
+#### CSS
+```html
+<link rel="stylesheet" href="//cdn.jsdelivr.net/jquery.amaran/0.5.4/amaran.min.css">
+```
+#### jQuery Plugin
+```html
+<script src="//cdn.jsdelivr.net/jquery.amaran/0.5.4/jquery.amaran.min.js"></script>
+```
